@@ -7,12 +7,12 @@ name: string; not null, indexed
 email: string; not null, indexed, unique
 location: ???
 password_digest: string; not null, unique
-> session_token: string; not null, indexed, unique
+session_token: string; not null, indexed, unique
 created_at: date; not null
 updated_at: date; not null
-•	Index on name
-•	Index on email, unique: true
-•	Index on session_token, unique: true
+* Index on name
+* Index on email, unique: true
+* Index on session_token, unique: true
 
 
 Projects:
@@ -28,8 +28,8 @@ location: ???
 created_at: date; not null
 updated_at: date; not null
 
-•	Index on creator_id
-•	Index on category_id
+* Index on creator_id
+* Index on category_id
 
 
 
@@ -45,7 +45,7 @@ ship_to: str; not null
 created_at: date; not null
 updated_at: date; not null
 
-•	Index on project_id
+* Index on project_id
 
 
 
@@ -59,9 +59,9 @@ reward_id: integer; foreign key, not null, indexed
 created_at: date; not null
 updated_at: date; not null
 
-•	Index on backer_id
-•	Index on reward_id
-•	Index on project_id
+* Index on backer_id
+* Index on reward_id
+* Index on project_id
 
 
 Categories:
