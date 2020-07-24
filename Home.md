@@ -1,6 +1,6 @@
 Welcome to the QuickStarter wiki!
 
- (Currently links to "real" Kickstarter)
+[Live Demo](https://www.kickstarter.com/)
 
 * [MVP List](https://github.com/cschreger/QuickStarter/wiki/MVP-List)
 * [Schema (needs formatting)](https://github.com/cschreger/QuickStarter/wiki/Schema)
