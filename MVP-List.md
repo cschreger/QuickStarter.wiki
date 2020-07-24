@@ -26,7 +26,8 @@ _QuickStarter_, a Kickstarter clone, is a web application that allows users to c
 * c.	All site visitors can view and access published projects 
 
 * For all campaigns:
-* * a.	View campaign title, description, FAQ, Updates, Community, Comments (tabs)
+* * a.	View campaign title, description, community
+* * * BONUS: FAQ, Updates, Comments
 * * b.	Real-time updated $Goal, Backers, Days to go 
 
 
