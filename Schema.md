@@ -9,8 +9,6 @@ name: string; not null, indexed
 
 email: string; not null, indexed, unique
 
-location: ???
-
 password_digest: string; not null
 
 session_token: string; not null, indexed, unique
