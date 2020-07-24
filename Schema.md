@@ -11,7 +11,7 @@ email: string; not null, indexed, unique
 
 location: ???
 
-password_digest: string; not null, unique
+password_digest: string; not null
 
 session_token: string; not null, indexed, unique
 
@@ -21,7 +21,6 @@ updated_at: date; not null
 
 * Index on name
 * Index on email, unique: true
-* Index on session_token, unique: true
 
 
 
