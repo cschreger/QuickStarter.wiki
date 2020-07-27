@@ -32,13 +32,13 @@ Following routes will render components into “Main Content”:
 /projects
 * Projects index page
 
-/projects/:project_id
+/projects/:projectId
 * Individual project show page
 
-/projects/:project_id/edit
+/projects/:projectId/edit
 * Edit an individual project
 
-/projects/:project_id/backings
+/projects/:projectId/backings
 * View all backings for a project (broken down by reward)
 
 /explore
@@ -47,5 +47,5 @@ Following routes will render components into “Main Content”:
 /explore/category/category_id
 * View projects for a specific category
 
-/explore/category/category_id/projects/:project_id
+/explore/category/category_id/projects/:projectId
 * Individual category-based project show page
