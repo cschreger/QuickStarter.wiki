@@ -14,38 +14,38 @@ Following routes will render components into “Main Content”:
 `/`
 * Splash/Homepage
 
-/login
+`/login`
 * Login Page (Session form)
 
-/signup
+`/signup`
 * Signup Page (Session form)
 
-/learn
+`/learn`
 * Creating a project info Page
 
-/start
+`/start`
 * Create a project
 
-/profile
+`/profile`
 * View profile page
 
-/projects
+`/projects`
 * Projects index page
 
-/projects/:projectId
+`/projects/:projectId`
 * Individual project show page
 
-/projects/:projectId/edit
+`/projects/:projectId/edit`
 * Edit an individual project
 
-/projects/:projectId/backings
+`/projects/:projectId/backings`
 * View all backings for a project (broken down by reward)
 
-/explore
+`/explore`
 * Visit categories/sub-categories/curated project lists
 
-/explore/category/category_id
+`/explore/category/category_id`
 * View projects for a specific category
 
-/explore/category/category_id/projects/:projectId
+`/explore/category/category_id/projects/:projectId`
 * Individual category-based project show page
