@@ -11,8 +11,8 @@
 | updated_at      	| datetime 	| not null                  	|
 
 
-`* Index on name`
-`* Index on email, unique: true`
+* Index on name
+* Index on email, unique: true
 
 
 
