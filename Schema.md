@@ -1,5 +1,7 @@
 **Schema:**
 
+**Users**:
+
 | id              	| integer  	| primary key, not null     	|
 |-----------------	|----------	|---------------------------	|
 | name            	| string   	| not null, indexed         	|
@@ -9,7 +11,6 @@
 | created_at      	| datetime 	| not null                  	|
 | updated_at      	| datetime 	| not null                  	|
 
-**Users**:
 
 id: integer; primary key, not null
 
