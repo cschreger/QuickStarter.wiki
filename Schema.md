@@ -1,7 +1,8 @@
 **users**:
 
-| id              	| integer  	| primary key, not null     	|
+| column name           | data type  	| details    	                |
 |-----------------	|----------	|---------------------------	|
+| id            	| integer   	| primary key, not null        	|
 | name            	| string   	| not null, indexed         	|
 | email           	| string   	| not null, indexed, unique 	|
 | password_digest 	| string   	| not null                  	|
