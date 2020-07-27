@@ -12,20 +12,6 @@
 | updated_at      	| datetime 	| not null                  	|
 
 
-id: integer; primary key, not null
-
-name: string; not null, indexed
-
-email: string; not null, indexed, unique
-
-password_digest: string; not null
-
-session_token: string; not null, indexed, unique
-
-created_at: date; not null
-
-updated_at: date; not null
-
 * Index on name
 * Index on email, unique: true
 
