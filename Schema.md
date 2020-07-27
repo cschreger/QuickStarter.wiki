@@ -1,6 +1,6 @@
 **Schema:**
 
-**Users**:
+**users**:
 
 | id              	| integer  	| primary key, not null     	|
 |-----------------	|----------	|---------------------------	|
