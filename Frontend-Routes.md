@@ -11,7 +11,7 @@ Component Organization:
 
 Following routes will render components into “Main Content”:
 
-/
+`/`
 * Splash/Homepage
 
 /login
