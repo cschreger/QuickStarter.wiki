@@ -22,7 +22,7 @@
 
 
 
-**Projects**:
+**projects**:
 
 | column name           | data type  	| details    	                     |
 |-----------------	|----------	|---------------------------	     |
