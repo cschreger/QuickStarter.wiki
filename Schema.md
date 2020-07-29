@@ -14,7 +14,7 @@
 * Index on name
 * Index on email, unique: true
 * Index on session_token, unique: true
-
+* has_many projects
 
 
 
@@ -41,6 +41,9 @@
 * Index on creator_id, references Id in users table
 * Index on category_id, references Id in categories table
 * Index on location_id, references Id in locations table
+* belongs_to user
+* belongs_to category
+* belongs_to location
 
 
 
