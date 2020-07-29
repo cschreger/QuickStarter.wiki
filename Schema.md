@@ -38,8 +38,9 @@
 | updated_at      	| datetime 	| not null             	             |
 
 
-* Index on creator_id
-* Index on category_id
+* Index on creator_id, references Id in users table
+* Index on category_id, references Id in categories table
+* Index on location_id, references Id in locations table
 
 
 
