@@ -6,7 +6,7 @@
 | name            	| string   	| not null, indexed         	|
 | email           	| string   	| not null, indexed, unique 	|
 | password_digest 	| string   	| not null                  	|
-| session_token   	| string   	| not null, indexed, unique          	|
+| session_token   	| string   	| not null, indexed, unique     |
 | created_at      	| datetime 	| not null                  	|
 | updated_at      	| datetime 	| not null                  	|
 
@@ -19,25 +19,19 @@
 
 **Projects**:
 
-id: integer; primary key, not null
+| column name           | data type  	| details    	                     |
+|-----------------	|----------	|---------------------------	     |
+| id            	| integer   	| primary key, not null              |
+| title            	| string   	| not null         	             |
+| description           | text   	| not null, 	                     |
+| goal_funding  	| integer   	| not null                           |
+| creator_id   	        | integer   	| not null, indexed, foreign key     |
+| category_id   	| integer   	| not null, indexed, foreign key     |
+| location_id   	| integer   	| not null, indexed, foreign key     |
+| campaign_end_date     | datetime      | not null                           |
+| created_at      	| datetime 	| not null            	             |
+| updated_at      	| datetime 	| not null             	             |
 
-title: string; not null
-
-description: text; not null
-
-goal_funding: integer; not null
-
-current_funding: integer, not null
-
-creator_id: integer; not null, foreign key, indexed
-
-category_id: integer; not null, foreign key, indexed
-
-location: ???
-
-created_at: date; not null
-
-updated_at: date; not null
 
 * Index on creator_id
 * Index on category_id
