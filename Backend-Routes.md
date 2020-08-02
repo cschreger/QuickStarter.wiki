@@ -29,7 +29,7 @@ Projects:
 
 Rewards:
 
-* GET /api/rewards - Fetch all rewards
+* GET /api/projects/:project_id/rewards - Fetch all rewards for a project
 * POST /api/projects/:project_id/rewards – Create a new reward for your project (must be signed in/project owner)
 
 
