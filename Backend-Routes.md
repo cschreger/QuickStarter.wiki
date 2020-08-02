@@ -29,16 +29,16 @@ Projects:
 
 Rewards:
 
+* GET /api/projects/:project_id/rewards
 * POST /api/projects/:project_id/rewards – Make a new reward for your project (must be signed in)
-* PATCH /api/projects/:project_id/rewards/:reward_id – Edit a reward for your project (must be signed in)
-* DELETE /api/projects/:project_id/rewards/:reward_id – Delete a reward for your project (must be signed in)
+
 
 
 
 Backings:
 
 * GET /api/projects/:project_id/backings – View all backings for your project (must be signed in)
-* GET /api/projects/:project_id/rewards/reward_id/backings – View all backings for  a given reward for your project (must be signed in)
+* POST /api/projects/:project_id/rewards/:reward_id/backings – Make a new backing for someone's project (must be signed in)
 
 
 Categories:
