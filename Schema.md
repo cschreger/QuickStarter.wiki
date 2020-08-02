@@ -95,10 +95,14 @@
 * belongs_to reward
 * belongs_to project
 
+***
 
+**categories**:
 
-**Categories**:
+| column name           | data type  	| details    	                     |
+|-----------------	|----------	|---------------------------	     |
+| id            	| integer   	| primary key, not null              |
+| category           	| string   	| not null                           |
 
-id: integer; primary key, not null
+* has_many projects
 
-category: string; not null
