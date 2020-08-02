@@ -20,25 +20,25 @@ Session:
 
 Projects:
 
-* GET /api/projects – View all projects
-* GET /api/projects/:project_id – Individual project show page
+* GET /api/projects – Fetch all projects
+* GET /api/projects/:project_id – Fetch individual project show page
 * POST /api/projects – Create new project (must be signed in)
 * PATCH /api/projects/:project_id – Edit your project (must be signed in/project owner)
-* DELETE /api/projects/:project_id – Delete your project (must be signed in)
+* DELETE /api/projects/:project_id – Delete your project (must be signed in/project owner)
 
 
 Rewards:
 
-* GET /api/projects/:project_id/rewards
-* POST /api/projects/:project_id/rewards – Make a new reward for your project (must be signed in/project owner)
+* GET /api/rewards - Fetch all rewards
+* POST /api/projects/:project_id/rewards – Create a new reward for your project (must be signed in/project owner)
 
 
 
 
 Backings:
 
-* GET /api/projects/:project_id/backings – View all backings for your project (must be signed in/project owner)
-* POST /api/projects/:project_id/rewards/:reward_id/backings – Make a new backing for someone's project (must be signed in)
+* GET /api/backings – Fetch all backings
+* POST /api/backings – Make a new backing for someone's project (must be signed in)
 
 
 Categories:
