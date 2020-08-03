@@ -43,6 +43,5 @@ Backings:
 
 Categories:
 
-* GET /api/categories – View all categories for projects
-* GET /api/categories/:category_id – View all project for a given category
+* GET /api/categories/:category_id – Fetch all projects for a given category
 
