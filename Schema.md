@@ -24,7 +24,7 @@
 
 
 
-**projects**:
+**`projects`**:
 
 | column name           | data type  	| details    	                     |
 |-----------------	|----------	|---------------------------	     |
@@ -54,7 +54,7 @@
 ***
 
 
-**rewards**:
+**`rewards`**:
 
 | column name           | data type  	| details    	                     |
 |-----------------	|----------	|---------------------------	     |
@@ -76,7 +76,7 @@
 
 ***
 
-**backings**:
+**`backings`**:
 
 | column name           | data type  	| details    	                     |
 |-----------------	|----------	|---------------------------	     |
@@ -97,7 +97,7 @@
 
 ***
 
-**categories**:
+**`categories`**:
 
 | column name           | data type  	| details    	                     |
 |-----------------	|----------	|---------------------------	     |
