@@ -12,8 +12,8 @@
 
 
 `Index on name`\
-`Index on email, unique: true`. return 
-`Index on session_token, unique: true`
+`Index on email, unique: true`\ 
+`Index on session_token, unique: true`\
 * has_many projects
 * has_many backings
 * has_many backed projects
@@ -40,9 +40,9 @@
 | updated_at      	| datetime 	| not null             	             |
 
 
-`Index on creator_id, references id in users table`
-`Index on category_id, references id in categories table`
-`Index on location_id, references id in locations table`
+`Index on creator_id, references id in users table`\
+`Index on category_id, references id in categories table`\
+`Index on location_id, references id in locations table`\
 * belongs_to creator
 * belongs_to category
 * belongs_to location
@@ -69,7 +69,7 @@
 | updated_at      	| datetime 	| not null             	             |
 
 
-`Index on project_id, reference id in projects table`
+`Index on project_id, reference id in projects table`\
 * belongs_to project
 
 
@@ -88,9 +88,9 @@
 | updated_at      	| datetime 	| not null             	             |
 
 
-`Index on backer_id, references id in users table`
-`Index on reward_id, references id in rewards table`
-`Index on project_id, references id in projects table`
+`Index on backer_id, references id in users table`\
+`Index on reward_id, references id in rewards table`\
+`Index on project_id, references id in projects table`\
 * belongs_to backer
 * belongs_to reward
 * belongs_to project
