@@ -44,8 +44,8 @@ Following routes will render components into “Main Content”:
 `/explore`
 * Visit categories/sub-categories/curated project lists
 
-`/explore/category/category_id`
+`/explore/category/categoryId`
 * View projects for a specific category
 
-`/explore/category/category_id/projects/:projectId`
+`/explore/category/categoryId/projects/:projectId`
 * Individual category-based project show page
