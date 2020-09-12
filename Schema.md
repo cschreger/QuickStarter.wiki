@@ -12,7 +12,7 @@
 
 
 `Index on name`\
-`Index on email, unique: true`\ 
+`Index on email, unique: true`\
 `Index on session_token, unique: true`
 * has_many projects
 * has_many backings
