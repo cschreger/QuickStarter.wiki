@@ -11,7 +11,7 @@
 | updated_at      	| datetime 	| not null                  	|
 
 
-`Index on name`/
+`Index on name`\
 `Index on email, unique: true`. return 
 `Index on session_token, unique: true`
 * has_many projects
